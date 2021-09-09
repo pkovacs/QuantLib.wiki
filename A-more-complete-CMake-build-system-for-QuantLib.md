@@ -374,7 +374,7 @@ $ ./b2 -d+2 --layout=tagged address-model=64 architecture=x86 variant=debug,rele
     toolset=gcc --prefix=$MY_INSTALL_DIR --build_dir=build --stage_dir=stage --with-thread \
     --with-test install
 popd
-# On Windows, in a native developer window, use the following (omit cxxflags and toolset):
+# On Windows, in a Native Tools Command Prompt for VS window, use the following (omit cxxflags and toolset):
 $ bootstrap.exe msvc
 $ b2.exe -d+2 --layout=tagged address-model=64 architecture=x86 variant=debug,release \
     threading=multi pch=off link=shared,static runtime-link=shared,static --prefix="C:\local" \
@@ -490,7 +490,7 @@ QuantLib-experiment42-debug
 
 ## Examples
 
-All examples assume QuantLib is unpacked to a directory `ql` and will be built in a directory `ql-build` at the same level (out of the source tree).  On Windows we open a native developers window.
+All examples assume QuantLib is unpacked to a directory `ql` and will be built in a directory `ql-build` at the same level (out of the source tree).  On Windows we open a Native Tools Command Prompt for VS window window.
 
 All examples assume Boost is installed to `C:\local` on Windows and `$HOME/local` on Linux.
 
