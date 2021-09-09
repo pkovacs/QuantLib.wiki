@@ -196,7 +196,7 @@ if (!Settings::instance().iborCouponSettings().usingAtParCoupons()) {
 
 ### Shared helper instances as global data
 
-Some global data were instances of helper classes shared as static members so that all instances can use the same helper.  This approach requires that QuantLib instantiate the helper class when the library initializes.  This behavior not ideal since the helper is instantiated _whether or not you actually use it_.  More importantly, it again creates a multi-threaded and session hazard, as described above.  Since the helper classes involved were small, I removed the static designation and thus allow the helper to be instantiated only when the containing class is instantiated.  Below is one example.
+Some global data were instances of helper classes shared as static members so that all instances can use the same helper.  This approach requires that QuantLib instantiate the helper class when the library initializes.  This behavior is not ideal since the helper is instantiated _whether or not you actually use it_.  More importantly, it again creates a multi-threaded and session hazard, as described above.  Since the helper classes involved were small, I removed the static designation and thus allow the helper to be instantiated only when the containing class is instantiated.  Below is one example.
 
 ```cpp
 // ql/math/distributions/normaldistribution.hpp
