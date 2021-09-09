@@ -496,7 +496,7 @@ All examples assume Boost is installed to `C:\local` on Windows and `$HOME/local
 
 CMake generators are either _single-configuration_ or _multi_configuration_.  If the single-config (make, nmake, etc.), the CMake variable `CMAKE_BUILD_TYPE` is used.  For multi-config generators (Visual Studio, Ninja Multi-Config, etc.), that option is ignored and the option `--config=` determines the build type.
 
-### Build Windows DLL: Debug w/static Boost, Visual Studio multi-config generator
+### Build Windows DLL: Debug w/static Boost, Ninja multi-config generator
 
 ```bash
 cd ql-build
@@ -509,12 +509,13 @@ cmake \
     -DQL_BUILD_EXAMPLES:BOOL=OFF \
     -DQL_INSTALL_BENCHMARK:BOOL=OFF \
     -DQL_INSTALL_TEST_SUITE:BOOL=OFF \
+    -G"Ninja Multi-Config" \
     ../ql
 cmake --build . --config=Debug --verbose --parallel 8
 cmake --build . --config=Debug --verbose --target install
 ```
 
-### Build static Windows lib: RelWithDebInfo w/static Boost, Ninja multi-config generator
+### Build static Windows lib: RelWithDebInfo w/static Boost, Visual Studio (default) multi-config generator
 
 ```bash
 cd ql-build
@@ -527,7 +528,6 @@ cmake \
     -DQL_BUILD_EXAMPLES:BOOL=OFF \
     -DQL_INSTALL_BENCHMARK:BOOL=OFF \
     -DQL_INSTALL_TEST_SUITE:BOOL=OFF \
-    -G"Ninja Multi-Config" \
     ../ql
 cmake --build . --config=RelWithDebInfo --verbose --parallel 8
 cmake --build . --config=RelWithDebInfo --verbose --target install
