@@ -490,7 +490,7 @@ QuantLib-experiment42-debug
 
 ## Examples
 
-All examples assume QuantLib is unpacked to a directory `ql` and will be built in a directory `ql-build` at the same level (out of the source tree).  On Windows we open a Native Tools Command Prompt for VS window window.
+All examples assume QuantLib is unpacked to a directory `ql` and will be built in a directory `ql-build` at the same level (out of the source tree).  On Windows we open a Native Tools Command Prompt for Visual Studio window.
 
 All examples assume Boost is installed to `C:\local` on Windows and `$HOME/local` on Linux.
 
