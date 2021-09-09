@@ -356,7 +356,7 @@ I prefer to use the simpler _tagged_ layout:
 libboost_unit_test_framework-mt-gd-x64.lib
 ```
 
-The commands below use `--layout=tagged` simply because that is my preference.  Adjust it if you prefer different tagging.  All viable configurations of static and shared are installed.  `b2` will issue a warning that the "shared library with static runtime combination " is not allowed.  That is normal. The other combinations are viable and we can make use of them.  Note too that I prefer to build Boost libraries with position independent code so that I can build PIC libraries and PIE executables which can be important for hardened systems.  On Windows, PIC and PIE and not applicable.
+The commands below use `--layout=tagged` simply because that is my preference.  Adjust it if you prefer different tagging.  All viable configurations of static and shared are installed.  `b2` will issue a warning that the "shared library with static runtime combination " is not allowed.  That is normal. The other combinations are viable and we can make use of them.  Note too that I prefer to build Boost libraries with position independent code so that I can build PIC libraries and PIE executables which can be important for hardened systems.  On Windows, PIC and PIE are not applicable.
 
 
 ```bash
