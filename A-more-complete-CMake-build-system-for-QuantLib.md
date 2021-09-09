@@ -252,7 +252,7 @@ displays the items that Linux guarantees to be globally unique, but Windows does
 
 ### Managing the singleton classes
 
-In order to ensure that a unique singleton object is used across all modules in a Windows process, we must manually export and import classes derived from template specializations of the `Singleton` class. Fortunately are only seven such classes, e.g. `Settings`, `IndexManager`, etc.
+In order to ensure that a unique singleton object is used across all modules in a Windows process, we must manually export and import classes derived from template specializations of the `Singleton` class. Fortunately there are only seven such classes, e.g. `Settings`, `IndexManager`, etc.
 
 For these we used the standard DLL import/export technique:
 
