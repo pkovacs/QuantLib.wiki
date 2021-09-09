@@ -564,5 +564,7 @@ cmake \
 # Build all three (tar.gz, .zip and .7Z)
 cmake --build . --verbose --target package_source
 # Build just 7z (or ZIP or TGZ)
-cpack cpack -G 7Z --config CPackSourceConfig.cmake
+cpack -G 7Z --config CPackSourceConfig.cmake
 ```
+
+Philip Kovacs
