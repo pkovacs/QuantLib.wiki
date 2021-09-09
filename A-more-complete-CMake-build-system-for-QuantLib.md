@@ -21,8 +21,8 @@
   - [Options](#options)
   - [Library name tagging](#library-name-tagging)
   - [Examples](#examples)
-    - [Build Windows DLL: Debug w/static Boost, Ninja multi-config generator](#build-windows-dll-debug-wstatic-boost-visual-studio-multi-config-generator)
-    - [Build static Windows lib: RelWithDebInfo w/static Boost, Visual Studio (default) multi-config generator](#build-static-windows-lib-relwithdebinfo-wstatic-boost-ninja-multi-config-generator)
+    - [Build Windows DLL: Debug w/static Boost, Ninja multi-config generator](#build-windows-dll-debug-wstatic-boost-ninja-multi-config-generator)
+    - [Build static Windows lib: RelWithDebInfo w/static Boost, Visual Studio (default) multi-config generator](#build-static-windows-lib-relwithdebinfo-wstatic-boost-visual-studio-multi-config-generator)
     - [Build shared Linux DSO: Release w/dynamic Boost, use make single-config generator](#build-shared-linux-dso-release-wdynamic-boost-use-make-single-config-generator)
     - [Build a source package](#build-a-source-package)
 
@@ -515,7 +515,7 @@ cmake --build . --config=Debug --verbose --parallel 8
 cmake --build . --config=Debug --verbose --target install
 ```
 
-### Build static Windows lib: RelWithDebInfo w/static Boost, Visual Studio (default) multi-config generator
+### Build static Windows lib: RelWithDebInfo w/static Boost, Visual Studio multi-config generator
 
 ```bash
 cd ql-build
